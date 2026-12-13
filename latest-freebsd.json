@@ -1,0 +1,10 @@
+{
+  "version": "1.4.0",
+  "notes": "### Nouveautés\n- Laurzya Scan existe maintenant pour FreeBSD 15.1 (chkrootkit, ClamAV, Lynis et failles connues des logiciels avec pkg audit).\n- Mises à jour plus sûres : le paquet est téléchargé dans un dossier privé.",
+  "notes_en": "### What's new\n- Laurzya Scan is now available for FreeBSD 15.1 (chkrootkit, ClamAV, Lynis and known software vulnerabilities with pkg audit).\n- Safer updates: the package is downloaded into a private folder.",
+  "notes_es": "### Novedades\n- Laurzya Scan ya está disponible para FreeBSD 15.1 (chkrootkit, ClamAV, Lynis y vulnerabilidades conocidas de los programas con pkg audit).\n- Actualizaciones más seguras: el paquete se descarga en una carpeta privada.",
+  "pkg": {
+    "file": "1.4.0/laurzya-rootcheck-1.4.0-freebsd-amd64.pkg",
+    "sha256": "a525e4ef39ed2b11a93fbf9cc2767d719acc52feb12069fbecaac9fea7dd20ed"
+  }
+}
