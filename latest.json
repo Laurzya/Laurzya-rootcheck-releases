@@ -1,10 +1,10 @@
 {
-  "version": "1.3.3",
-  "notes": "### Correction\n- Le message « ClamAV OUTDATED » est expliqué simplement : normal sur Debian, ta base de virus reste à jour.",
-  "notes_en": "### Fix\n- The “ClamAV OUTDATED” message is explained simply: normal on Debian, your virus database stays up to date.",
-  "notes_es": "### Corrección\n- Se explica el mensaje «ClamAV OUTDATED»: es normal en Debian, tu base de virus sigue al día.",
+  "version": "1.4.0",
+  "notes": "### Nouveautés\n- Laurzya Scan existe maintenant pour FreeBSD 15.1 (chkrootkit, ClamAV, Lynis et failles connues des logiciels avec pkg audit).\n- Mises à jour plus sûres : le paquet est téléchargé dans un dossier privé.",
+  "notes_en": "### What's new\n- Laurzya Scan is now available for FreeBSD 15.1 (chkrootkit, ClamAV, Lynis and known software vulnerabilities with pkg audit).\n- Safer updates: the package is downloaded into a private folder.",
+  "notes_es": "### Novedades\n- Laurzya Scan ya está disponible para FreeBSD 15.1 (chkrootkit, ClamAV, Lynis y vulnerabilidades conocidas de los programas con pkg audit).\n- Actualizaciones más seguras: el paquete se descarga en una carpeta privada.",
   "deb": {
-    "file": "1.3.3/laurzya-rootcheck_1.3.3_amd64.deb",
-    "sha256": "697e98beb9196cf8fad338c09580806e1a5634412db6edcb3c9280030e98f55a"
+    "file": "1.4.0/laurzya-rootcheck_1.4.0_amd64.deb",
+    "sha256": "9c2d549b49dd0beb8aea26b5d5702376969d021c84bb9f480694658a930e7eeb"
   }
 }
