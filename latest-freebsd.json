@@ -1,0 +1,10 @@
+{
+  "version": "1.5.3",
+  "notes": "### Nouveautés\n- Laurzya Scan s'appelle maintenant Laurzya Security. Tes rapports et tes réglages sont gardés.\n- Audit Lynis : explication simple quand un seul serveur DNS est réglé.\n- La fenêtre répond aussi pendant une animation (petite roue d'attente).\n- Même numéro de version que sur Debian, Fedora et OpenBSD.",
+  "notes_en": "### What’s new\n- Laurzya Scan is now called Laurzya Security. Your reports and settings are kept.\n- Lynis audit: simple explanation when only one DNS server is set.\n- The window also responds during an animation (small waiting wheel).\n- Same version number as on Debian, Fedora and OpenBSD.",
+  "notes_es": "### Novedades\n- Laurzya Scan se llama ahora Laurzya Security. Tus informes y ajustes se conservan.\n- Auditoría Lynis: explicación sencilla cuando solo hay un servidor DNS configurado.\n- La ventana también responde durante una animación (ruedecita de espera).\n- Mismo número de versión que en Debian, Fedora y OpenBSD.",
+  "pkg": {
+    "file": "1.5.3/laurzya-rootcheck-1.5.3-freebsd-amd64.pkg",
+    "sha256": "1b5ff24a8b697e88232a0151e8138c5072c4aa3a486d80cd6ab439a45d0be6f9"
+  }
+}

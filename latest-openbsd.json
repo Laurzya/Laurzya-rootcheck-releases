@@ -1,0 +1,10 @@
+{
+  "version": "1.5.3",
+  "notes": "### Nouveautés\n- Laurzya Security a maintenant le même numéro de version sur Debian, Fedora, FreeBSD et OpenBSD. Rien d'autre ne change sur OpenBSD.",
+  "notes_en": "### What’s new\n- Laurzya Security now has the same version number on Debian, Fedora, FreeBSD and OpenBSD. Nothing else changes on OpenBSD.",
+  "notes_es": "### Novedades\n- Laurzya Security tiene ahora el mismo número de versión en Debian, Fedora, FreeBSD y OpenBSD. Nada más cambia en OpenBSD.",
+  "tgz": {
+    "file": "1.5.3/laurzya-rootcheck-1.5.3.tgz",
+    "sha256": "b487c94c5322733d2fc7653b7f93ccaa778298ab49204b901ea7e22785e24e0e"
+  }
+}

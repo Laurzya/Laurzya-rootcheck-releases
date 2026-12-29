@@ -1,0 +1,14 @@
+{
+  "version": "1.5.3",
+  "notes": "### Nouveautés\n- Laurzya Security a maintenant le même numéro de version sur Debian, Fedora, FreeBSD et OpenBSD.\n- La fenêtre répond aussi pendant une animation (petite roue d'attente).",
+  "notes_en": "### What’s new\n- Laurzya Security now has the same version number on Debian, Fedora, FreeBSD and OpenBSD.\n- The window also responds during an animation (small waiting wheel).",
+  "notes_es": "### Novedades\n- Laurzya Security tiene ahora el mismo número de versión en Debian, Fedora, FreeBSD y OpenBSD.\n- La ventana también responde durante una animación (ruedecita de espera).",
+  "deb": {
+    "file": "1.5.3/laurzya-rootcheck_1.5.3_amd64.deb",
+    "sha256": "7bd06dc9fd6a4c4718271f8a7cccf0b344282af4d6509104771fa38151e5d217"
+  },
+  "rpm": {
+    "file": "1.5.3/laurzya-rootcheck-1.5.3-1.x86_64.rpm",
+    "sha256": "e246a683a51ecc218fe90fe89674642573b5a2a2922d82360730c4c4cd98f073"
+  }
+}
